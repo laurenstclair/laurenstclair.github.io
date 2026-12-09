@@ -14,15 +14,22 @@ redirect_from:
 * Basic config options: _config.yml
 * Top navigation bar config: _data/navigation.yml
 * Single pages: _pages/
-* Collections of pages are .md or .html files in:
-  * _publications/
-  * _portfolio/
-  * _posts/
-  * _teaching/
-  * _talks/
+* Portfolio entries are .md or .html files in _portfolio/; each entry represents a PLO and uses `portfolio_type: plo`.
+* Add related project, course, and skill tags to each PLO entry with the prefixes `project:`, `course:`, and `skill:`. Use quoted tags to preserve readable names. For example:
+
+  ```yaml
+  portfolio_type: plo
+  tags:
+    - "project:SpokenWeb"
+    - "course:LIBR 598"
+    - "skill:Digital preservation"
+  ```
+
+  The Projects, Courses, and Skills pages group PLO entries by each matching tag. Describe experience directly in the PLO entry.
+* Blog posts are in _posts/.
 * Footer: _includes/footer.html
 * Static files (like PDFs): /files/
-* Profile image (can set in _config.yml): images/profile.png
+* Profile image (can set in _config.yml): images/profile.jpg
 
 ## Tips and hints
 

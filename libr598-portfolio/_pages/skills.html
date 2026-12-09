@@ -1,0 +1,26 @@
+---
+layout: archive
+title: "Skills"
+permalink: /skills/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% include group-by-array collection=site.portfolio field="tags" %}
+{% assign found_skills = false %}
+{% for tag in group_names %}
+  {% assign tag_prefix = tag | slice: 0, 6 %}
+  {% if tag_prefix == "skill:" %}
+    {% assign found_skills = true %}
+    <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag | remove_first: "skill:" }}</h2>
+    {% assign posts = group_items[forloop.index0] %}
+    {% for post in posts %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+{% unless found_skills %}
+  <p>Skills will appear here when PLO entries are tagged with <code>skill:</code>.</p>
+{% endunless %}

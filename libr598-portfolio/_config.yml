@@ -24,12 +24,12 @@ repository: "laurenstclair/laurenstclair.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar: "profile.png"
+  avatar: "profile.jpg"
   name: "Lauren St. Clair"
   pronouns: "she/her"
-  bio: "I am an emerging information professional with an MLIS and an MAS from the UBC School of Information (2024–2027). I hold a BSc in Computer Science from UBC Okanagan and previously worked as an undergraduate research assistant with the SpokenWeb Project (2019–2020). My research include data justice, community archives, digital preservation, infrastructures of solidarity and relationality, and their implications for community archive agency and sustainability."
+  bio: "I am an emerging information professional with an MLIS and an MAS from the UBC School of Information (2024–2027)."
   location: "Vancouver, BC, Canada"
-  employer: "University of British Columbia | School of Information | Master of Library and Information Studies (MLIS), Master of Archival Studies (MAS)"
+  employer: "University of British Columbia"
   uri: # URL
   email: "laurstclair@pm.me"
 
@@ -39,22 +39,12 @@ author:
   # Social media
   linkedin: "https://www.linkedin.com/in/lauren-d-stclair/"
 
-# Publication Category - The following the list of publication categories and their headings
-publication_category:
-  books:
-    title: "Books"
-  manuscripts:
-    title: "Journal Articles"
-  conferences:
-    title: "Conference Papers"
-
 # Site Settings
 teaser: # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs: true # true, false (default)
 words_per_minute: 160
 future: true
 read_more: "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link: false #change to true to add link to talkmap on talks page
 comments:
   provider: # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -160,16 +150,7 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
   portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -193,24 +174,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
   # _portfolio
   - scope:
       path: ""
@@ -219,15 +182,7 @@ defaults:
       layout: single
       author_profile: true
       share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
+      comments: true
 
 # Sass/SCSS
 sass:

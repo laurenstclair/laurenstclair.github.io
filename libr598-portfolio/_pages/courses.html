@@ -1,0 +1,26 @@
+---
+layout: archive
+title: "Courses"
+permalink: /courses/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% include group-by-array collection=site.portfolio field="tags" %}
+{% assign found_courses = false %}
+{% for tag in group_names %}
+  {% assign tag_prefix = tag | slice: 0, 7 %}
+  {% if tag_prefix == "course:" %}
+    {% assign found_courses = true %}
+    <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag | remove_first: "course:" }}</h2>
+    {% assign posts = group_items[forloop.index0] %}
+    {% for post in posts %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+{% unless found_courses %}
+  <p>Courses will appear here when PLO entries are tagged with <code>course:</code>.</p>
+{% endunless %}

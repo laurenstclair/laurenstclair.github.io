@@ -1,0 +1,17 @@
+---
+layout: archive
+title: "Program Learning Outcomes (PLOs)"
+permalink: /plos/
+author_profile: true
+redirect_from:
+  - /portfolio/
+---
+
+{% include base_path %}
+
+{% assign plos = site.portfolio | where: "portfolio_type", "plo" %}
+{% for post in plos %}
+  {% include archive-single.html %}
+{% else %}
+  <p>Program learning outcomes will appear here as they are added to the portfolio.</p>
+{% endfor %}

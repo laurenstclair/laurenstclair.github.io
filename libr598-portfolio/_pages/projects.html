@@ -1,0 +1,27 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% include group-by-array collection=site.portfolio field="tags" %}
+{% assign found_projects = false %}
+{% for tag in group_names %}
+  {% assign tag_prefix = tag | slice: 0, 8 %}
+  {% if tag_prefix == "project:" %}
+    {% assign found_projects = true %}
+    <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag | remove_first: "project:" }}</h2>
+    {% assign posts = group_items[forloop.index0] %}
+    {% for post in posts %}
+      {% include archive-single.html %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+{% unless found_projects %}
+  <p>Projects will appear here when PLO entries are tagged with <code>project:</code>.</p>
+{% endunless %}
+
