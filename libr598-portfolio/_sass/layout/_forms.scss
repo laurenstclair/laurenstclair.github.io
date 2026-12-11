@@ -354,6 +354,149 @@ select:focus {
   z-index: 11;
 }
 
+.course-filter,
+.plo-filter {
+  margin-bottom: 1em;
+  padding: 0.75em 1em;
+  border: 1px solid rgba(#11999e, 0.55);
+  border-radius: $border-radius;
+  font-size: $type-size-6;
+
+  legend {
+    margin-bottom: 0.4em;
+    font-weight: bold;
+  }
+
+  p {
+    margin-bottom: 0.5em;
+  }
+
+  .btn {
+    margin-top: 0.75em;
+  }
+}
+
+.course-filter__options,
+.plo-filter__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.25em;
+}
+
+.course-filter__option,
+.plo-filter__option {
+  display: flex;
+  flex: 1 1 20em;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 0.45em;
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1.4;
+}
+
+.course-filter__option input[type="checkbox"],
+.plo-filter__option input[type="checkbox"] {
+  display: inline-block;
+  flex: 0 0 auto;
+  margin: 0.15em 0 0;
+  accent-color: var(--global-base-color);
+}
+
+.plo-filter__groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75em;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.plo-filter__group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  legend {
+    padding-bottom: 0.25em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+}
+
+.plo-filter__toggle {
+  position: relative;
+  display: flex;
+  flex: 1 1 20em;
+  align-items: center;
+  min-width: 0;
+  gap: 0.55em;
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+
+  input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .plo-filter__switch {
+    position: relative;
+    flex: 0 0 2.2em;
+    height: 1.2em;
+    border-radius: 1em;
+    background: var(--global-border-color);
+    transition: background-color 0.2s ease;
+
+    &::before {
+      position: absolute;
+      top: 0.15em;
+      left: 0.15em;
+      width: 0.9em;
+      height: 0.9em;
+      border-radius: 50%;
+      background: var(--global-bg-color);
+      box-shadow: 0 1px 2px rgba(#000, 0.25);
+      content: "";
+      transition: transform 0.2s ease;
+    }
+  }
+
+  input:checked + .plo-filter__switch {
+    background: var(--global-base-color);
+
+    &::before {
+      transform: translateX(1em);
+    }
+  }
+
+  input:focus-visible + .plo-filter__switch {
+    outline: 2px solid var(--global-base-color);
+    outline-offset: 2px;
+  }
+}
+
+.plo-filter__option {
+  flex-basis: 20em;
+}
+
+.plo-filter__status {
+  font-size: $type-size-6;
+}
+
+.course-filter__status {
+  font-size: $type-size-6;
+}
+
 
 
 /*

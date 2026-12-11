@@ -5,7 +5,10 @@ FROM ruby:3.2
 RUN apt-get update && apt-get install -y \
     build-essential \
     nodejs \
+    npm \
     && rm -rf /var/lib/apt/lists/*
+
+RUN npm install --global uglify-js
 
 
 # Create a non-root user with UID 1000

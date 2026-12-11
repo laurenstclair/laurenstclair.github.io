@@ -11,17 +11,14 @@ main:
   - title: "About"
     url: /about/
 
-  - title: "Projects"
-    url: /projects/
-
-  - title: "Courses"
-    url: /courses/
-
-  - title: "Skills"
-    url: /skills/
+  - title: "Criteria"
+    url: /criteria/
 
   - title: "PLOs"
     url: /plos/
+
+  - title: "Courses"
+    url: /courses/
 
   - title: "CV"
     url: /cv/

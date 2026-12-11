@@ -27,7 +27,7 @@ author:
   avatar: "profile.jpg"
   name: "Lauren St. Clair"
   pronouns: "she/her"
-  bio: "I am an emerging information professional with an MLIS and an MAS from the UBC School of Information (2024–2027)."
+  bio: "I'm an information professional with an MLIS and MAS from the UBC School of Information (2024–2027), interested in participatory and community-oriented information work."
   location: "Vancouver, BC, Canada"
   employer: "University of British Columbia"
   uri: # URL
@@ -37,7 +37,7 @@ author:
   github: "laurenstclair"
 
   # Social media
-  linkedin: "https://www.linkedin.com/in/lauren-d-stclair/"
+  linkedin: "lauren-d-stclair"
 
 # Site Settings
 teaser: # filename of teaser fallback teaser image placed in /images/ for social media previews

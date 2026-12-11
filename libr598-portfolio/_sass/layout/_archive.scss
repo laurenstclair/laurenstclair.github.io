@@ -66,6 +66,92 @@
   }
 }
 
+.portfolio-metadata {
+  margin-top: 0.5em;
+  font-size: $type-size-6;
+
+  p {
+    margin: 0.25em 0;
+  }
+}
+
+.portfolio-metadata__type {
+  display: inline-block;
+  padding: 0.15em 0.55em;
+  border: 1px solid transparent;
+  border-radius: $border-radius;
+}
+
+.portfolio-metadata__type--short {
+  background-color: rgba(#11999e, 0.12);
+  border-color: rgba(#11999e, 0.35);
+}
+
+.portfolio-metadata__type--long {
+  background-color: rgba(#d49a32, 0.14);
+  border-color: rgba(#d49a32, 0.4);
+}
+
+.plo-view-controls {
+  display: flex;
+  gap: 0.5em;
+  margin: 1em 0;
+}
+
+.plo-view-controls__button {
+  padding: 0.4em 0.8em;
+  color: var(--global-text-color);
+  font: inherit;
+  font-size: $type-size-6;
+  background: var(--global-bg-color);
+  border: 1px solid var(--global-base-color);
+  border-radius: $border-radius;
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    color: #fff;
+    background: var(--global-base-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-base-color);
+    outline-offset: 2px;
+  }
+}
+
+.plo-posts--grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1em;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoint($large) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  > .list__item,
+  > .plo-filter__result {
+    margin: 0;
+    padding: 0;
+  }
+
+  > .plo-filter__result > .list__item {
+    margin: 0;
+    padding: 0;
+  }
+
+  .archive__item {
+    height: 100%;
+    padding: 1em;
+    border: 1px solid var(--global-base-color);
+    border-radius: $border-radius;
+    box-sizing: border-box;
+  }
+}
+
 .archive__item-teaser {
   border-radius: $border-radius;
   overflow: hidden;

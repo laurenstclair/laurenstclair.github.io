@@ -124,6 +124,7 @@ a {
   &:hover,
   &:active {
     outline: 0;
+    color: var(--global-link-color-hover);
   }
 }
 
