@@ -66,6 +66,12 @@
   }
 }
 
+.masthead__logo {
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+
 .masthead__menu-item.selected a {
   color: var(--global-text-color);
   font-weight: 700;

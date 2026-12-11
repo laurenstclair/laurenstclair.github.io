@@ -12,7 +12,7 @@ site_theme: "mint" # The available themes options are "default", "air", "sunrise
 title: "Lauren St. Clair's Portfolio" # Update this with the title of your site
 title_separator: "-"
 name: &name "Lauren St. Clair"
-description: &description "Lauren St. Clair's portfolio created for LIBR 598" # Update this with a general description of your site, this is the default if not overridden by a page
+description: &description "Lauren St. Clair's portfolio created for LIBR 598 2026" # Update this with a general description of your site, this is the default if not overridden by a page
 url:
   "https://laurenstclair.github.io" # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
   # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -27,7 +27,7 @@ author:
   avatar: "profile.jpg"
   name: "Lauren St. Clair"
   pronouns: "she/her"
-  bio: "I'm an information professional with an MLIS and MAS from the UBC School of Information (2024–2027), interested in participatory and community-oriented information work."
+  bio: "I'm an information professional interested in participatory and community-oriented information work with an MLIS and MAS from the UBC School of Information (2024–2027)."
   location: "Vancouver, BC, Canada"
   employer: "University of British Columbia"
   uri: # URL
@@ -41,7 +41,7 @@ author:
 
 # Site Settings
 teaser: # filename of teaser fallback teaser image placed in /images/ for social media previews
-breadcrumbs: true # true, false (default)
+breadcrumbs: false # true, false (default)
 words_per_minute: 160
 future: true
 read_more: "disabled" # if enabled, adds "Read more" links to excerpts
@@ -165,7 +165,6 @@ defaults:
       author_profile: true
       read_time: true
       comments: true
-      share: true
       related: true
   # _pages
   - scope:
@@ -181,7 +180,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
       comments: true
 
 # Sass/SCSS

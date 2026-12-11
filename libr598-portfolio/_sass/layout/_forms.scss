@@ -199,7 +199,6 @@ input[type="hidden"] {
   margin-left: 10px;
 }
 
-
 /*
    Disabled state
    ========================================================================== */
@@ -213,7 +212,6 @@ textarea[readonly] {
   opacity: 0.5;
   cursor: not-allowed;
 }
-
 
 /*
    Focus & active state
@@ -232,7 +230,6 @@ input[type="checkbox"]:focus,
 select:focus {
   box-shadow: none;
 }
-
 
 /*
    Help text
@@ -254,7 +251,6 @@ select:focus {
   vertical-align: middle;
   padding-left: 5px;
 }
-
 
 /*
    .form-inline
@@ -283,8 +279,8 @@ select:focus {
 .form-inline .checkbox input[type="checkbox"] {
   float: left;
   margin-left: 0;
-  margin-right: 3px; }
-
+  margin-right: 3px;
+}
 
 /*
    .form-search
@@ -323,13 +319,12 @@ select:focus {
   margin-right: 3px;
 }
 
-
 /*
    .form--loading
    ========================================================================== */
 
 .form--loading:before {
-  content: '';
+  content: "";
 }
 
 .form--loading .form__spinner {
@@ -354,12 +349,21 @@ select:focus {
   z-index: 11;
 }
 
+.plo-filter-accordion {
+  margin-bottom: 1em;
+
+  > summary {
+    margin-bottom: 0.4em;
+    font-weight: bold;
+    cursor: pointer;
+  }
+}
+
 .course-filter,
 .plo-filter {
   margin-bottom: 1em;
   padding: 0.75em 1em;
-  border: 1px solid rgba(#11999e, 0.55);
-  border-radius: $border-radius;
+  border: 2px solid rgba(#11999e, 0.55);
   font-size: $type-size-6;
 
   legend {
@@ -376,15 +380,21 @@ select:focus {
   }
 }
 
-.course-filter__options,
-.plo-filter__options {
+.plo-filter {
+  margin-bottom: 0;
+}
+
+html[data-theme="dark"] .plo-filter .btn {
+  color: var(--global-bg-color) !important;
+}
+
+.course-filter__options {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25em 1.25em;
 }
 
-.course-filter__option,
-.plo-filter__option {
+.course-filter__option {
   display: flex;
   flex: 1 1 20em;
   align-items: flex-start;
@@ -396,8 +406,7 @@ select:focus {
   line-height: 1.4;
 }
 
-.course-filter__option input[type="checkbox"],
-.plo-filter__option input[type="checkbox"] {
+.course-filter__option input[type="checkbox"] {
   display: inline-block;
   flex: 0 0 auto;
   margin: 0.15em 0 0;
@@ -407,11 +416,7 @@ select:focus {
 .plo-filter__groups {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0.75em;
-
-  @include breakpoint($small) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  gap: 0.5em;
 }
 
 .plo-filter__group {
@@ -420,23 +425,22 @@ select:focus {
   padding: 0;
   border: 0;
 
-  legend {
-    padding-bottom: 0.25em;
-    border-bottom: 1px solid var(--global-border-color);
-  }
+  // legend {
+  //   padding-bottom: 0.25em;
+  //   border-bottom: 1px solid var(--global-border-color);
+  // }
 }
 
-.plo-filter__toggle {
+.plo-filter__type-options {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3em;
+}
+
+.plo-filter__type-option {
   position: relative;
-  display: flex;
-  flex: 1 1 20em;
-  align-items: center;
-  min-width: 0;
-  gap: 0.55em;
+  display: inline-block;
   margin: 0;
-  font-family: inherit;
-  font-size: inherit;
-  line-height: 1.4;
   cursor: pointer;
 
   input {
@@ -449,44 +453,56 @@ select:focus {
     white-space: nowrap;
   }
 
-  .plo-filter__switch {
-    position: relative;
-    flex: 0 0 2.2em;
-    height: 1.2em;
-    border-radius: 1em;
-    background: var(--global-border-color);
-    transition: background-color 0.2s ease;
-
-    &::before {
-      position: absolute;
-      top: 0.15em;
-      left: 0.15em;
-      width: 0.9em;
-      height: 0.9em;
-      border-radius: 50%;
-      background: var(--global-bg-color);
-      box-shadow: 0 1px 2px rgba(#000, 0.25);
-      content: "";
-      transition: transform 0.2s ease;
-    }
+  span {
+    display: block;
+    padding: 0.3em 0.65em;
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+    transition:
+      color 0.15s ease,
+      background-color 0.15s ease,
+      border-color 0.15s ease;
   }
 
-  input:checked + .plo-filter__switch {
+  input:checked + span {
+    color: #fff;
     background: var(--global-base-color);
-
-    &::before {
-      transform: translateX(1em);
-    }
+    border-color: var(--global-base-color);
   }
 
-  input:focus-visible + .plo-filter__switch {
+  input:focus-visible + span {
     outline: 2px solid var(--global-base-color);
     outline-offset: 2px;
   }
 }
 
-.plo-filter__option {
-  flex-basis: 20em;
+html[data-theme="dark"] .plo-filter__type-option input:checked + span {
+  color: var(--global-bg-color);
+}
+
+.plo-filter__checkbox-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14em, 1fr));
+  gap: 0.35em 0.75em;
+}
+
+.plo-filter__checkbox-option {
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 0.45em;
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+
+  input[type="checkbox"] {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin: 0.15em 0 0;
+    accent-color: var(--global-base-color);
+  }
 }
 
 .plo-filter__status {
@@ -496,8 +512,6 @@ select:focus {
 .course-filter__status {
   font-size: $type-size-6;
 }
-
-
 
 /*
    Google search form
@@ -525,7 +539,7 @@ select:focus {
   color: #000;
   border-width: 2px !important;
   border-style: solid !important;
-  border-color: lighten(#000,50);
+  border-color: lighten(#000, 50);
   border-radius: $border-radius;
 }
 

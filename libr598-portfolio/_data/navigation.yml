@@ -17,8 +17,5 @@ main:
   - title: "PLOs"
     url: /plos/
 
-  - title: "Courses"
-    url: /courses/
-
   - title: "CV"
     url: /cv/

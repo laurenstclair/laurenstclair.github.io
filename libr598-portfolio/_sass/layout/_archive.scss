@@ -119,6 +119,10 @@
   }
 }
 
+html[data-theme="dark"] .plo-view-controls__button[aria-pressed="true"] {
+  color: var(--global-bg-color);
+}
+
 .plo-posts--grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -145,11 +149,25 @@
 
   .archive__item {
     height: 100%;
-    padding: 1em;
+    padding: 0.75em 1em 1em;
     border: 1px solid var(--global-base-color);
     border-radius: $border-radius;
     box-sizing: border-box;
   }
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+
+  .portfolio-metadata__skills,
+  .portfolio-metadata__courses,
+  .portfolio-metadata__artifacts {
+    display: none;
+  }
+}
+
+.home-plo-grid {
+  margin: 1em 0 2em;
 }
 
 .archive__item-teaser {

@@ -8,7 +8,7 @@
     {% endif %}
 
     {% if portfolio_item.tags.size > 0 %}
-      <p><strong>Skills:</strong>
+      <p class="portfolio-metadata__skills"><strong>Skills:</strong>
         {% for tag in portfolio_item.tags %}
           <a href="{{ base_path }}{{ site.tag_archive.path }}#{{ tag | slugify }}" class="page__taxonomy-item" rel="tag">{{ tag | escape }}</a>{% unless forloop.last %}, {% endunless %}
         {% endfor %}
@@ -16,7 +16,7 @@
     {% endif %}
 
     {% if portfolio_item.course.size > 0 %}
-      <p><strong>Courses:</strong>
+      <p class="portfolio-metadata__courses"><strong>Courses:</strong>
         {% for course in portfolio_item.course %}
           {{ course | escape }}{% unless forloop.last %}, {% endunless %}
         {% endfor %}
@@ -24,7 +24,7 @@
     {% endif %}
 
     {% if portfolio_item.artifact.size > 0 %}
-      <p><strong>Artifacts:</strong>
+      <p class="portfolio-metadata__artifacts"><strong>Artifacts:</strong>
         {% for artifact in portfolio_item.artifact %}
           {{ artifact | escape }}{% unless forloop.last %}; {% endunless %}
         {% endfor %}

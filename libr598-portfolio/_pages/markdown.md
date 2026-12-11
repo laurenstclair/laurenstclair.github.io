@@ -15,7 +15,7 @@ redirect_from:
 - Top navigation bar config: \_data/navigation.yml
 - Single pages: \_pages/
 - Portfolio entries are .md or .html files in \_portfolio/; each entry represents a PLO and uses `portfolio_type: plo` and its numeric `plo_number` for sorting.
-- Add `plo_type: short` or `plo_type: long` to identify the reflection format. Add related courses and artifacts to each PLO entry as YAML lists. The Courses and Artifacts pages group PLO entries by these values. Use `tags` for skills. For example:
+- Add `plo_type: short` or `plo_type: long` to identify the reflection format. Add related courses and artifacts to each PLO entry as YAML lists. The PLO page filters entries by reflection type, skills, and courses; the Artifacts page groups entries by artifact. Use `tags` for skills. For example:
 
   ```yaml
   portfolio_type: plo
