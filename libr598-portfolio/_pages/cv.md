@@ -9,6 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
+- [CV (PDF)]({{ '/files/CV_Lauren%20St.%20Clair.pdf' | relative_url }})
+- [Resume (PDF)]({{ '/files/Lauren-St-Clair-Resume.pdf' | relative_url }})
+
 ## Education
 
 **2024–2027 —** Dual Master of Archival Studies and Library and Information Studies (MAS / MLIS), University of British Columbia. GPA: 4.30 / 4.33.

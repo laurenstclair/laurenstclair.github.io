@@ -6,7 +6,13 @@ portfolio_type: plo
 plo_number: 3
 featured: true
 plo_type: "short"
-tags: []
+tags:
+  [
+    Documentation,
+    Archival Preservation,
+    Archival Arrangement and Description,
+    CollectiveAccess,
+  ]
 course:
   - "LIBR 509: Foundations of Resource Description and Knowledge Organization"
   - "ARST 515: Arrangement and Description of Archives"
@@ -31,7 +37,7 @@ Score: 16/20
 
 ## Artifacts
 
-Descriptive work and creation of records in CollectiveAccess for the Woman Alive series a part of the Vancouver Status of Women (VSW) fonds at VIVO Media Arts Centre's Crista Dahl Media Library & Archive (2025–2026)
+Descriptive work and creation of records in CollectiveAccess for the [Woman Alive series a part of the Vancouver Status of Women (VSW) fonds at VIVO Media Arts Centre's Crista Dahl Media Library & Archive](https://vivo.whirlihost.com/Detail/collections/5728) (2025–2026)
 
 ## Reflection
 

@@ -35,7 +35,7 @@ Contribute to the advancement of the field through informed practice, service an
 
 Supporting artifacts:
 
-- PLO 3: Descriptive work and creation of records in CollectiveAccess for the Woman Alive series a part of the Vancouver Status of Women (VSW) fonds at VIVO Media Arts Centre's Crista Dahl Media Library & Archive (2025–2026).
+- PLO 3: Descriptive work and creation of records in CollectiveAccess for the [Woman Alive series](https://vivo.whirlihost.com/Detail/collections/5728) a part of the Vancouver Status of Women (VSW) fonds at VIVO Media Arts Centre's Crista Dahl Media Library & Archive (2025–2026).
 - PLO 4: [SoundBox Collection Website](https://soundbox.ok.ubc.ca), SpokenWeb UBC Okanagan.
 
 ## Reflection
