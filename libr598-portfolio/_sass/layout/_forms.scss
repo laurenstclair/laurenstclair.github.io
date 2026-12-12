@@ -359,7 +359,6 @@ select:focus {
   }
 }
 
-.course-filter,
 .plo-filter {
   margin-bottom: 1em;
   padding: 0.75em 1em;
@@ -386,31 +385,6 @@ select:focus {
 
 html[data-theme="dark"] .plo-filter .btn {
   color: var(--global-bg-color) !important;
-}
-
-.course-filter__options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25em 1.25em;
-}
-
-.course-filter__option {
-  display: flex;
-  flex: 1 1 20em;
-  align-items: flex-start;
-  min-width: 0;
-  gap: 0.45em;
-  margin: 0;
-  font-family: inherit;
-  font-size: inherit;
-  line-height: 1.4;
-}
-
-.course-filter__option input[type="checkbox"] {
-  display: inline-block;
-  flex: 0 0 auto;
-  margin: 0.15em 0 0;
-  accent-color: var(--global-base-color);
 }
 
 .plo-filter__groups {
@@ -506,10 +480,6 @@ html[data-theme="dark"] .plo-filter__type-option input:checked + span {
 }
 
 .plo-filter__status {
-  font-size: $type-size-6;
-}
-
-.course-filter__status {
   font-size: $type-size-6;
 }
 

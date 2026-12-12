@@ -22,6 +22,8 @@ Reflect in an informed and critical manner on information infrastructures and pr
 
 ## Artifacts
 
+- B.B.U.N.O. collection: [CONTENTdm](https://cdm15935.contentdm.oclc.org/digital/collection/p15935coll124]); [Arca/Islandora](https://ubcischool.arcabc.ca/building-bridges-untitled-number-one-bbuno-collection)
+
 ## Reflection
 
 Add relevant experience and reflection here. Add `artifact` and `course` values above as applicable.

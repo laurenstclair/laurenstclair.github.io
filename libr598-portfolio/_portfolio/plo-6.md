@@ -20,6 +20,8 @@ Communicate clearly using a range of media suited to diverse audiences and goals
 
 ## Artifacts
 
+- [Caring for community memory in times of change toolkit](https://community-memory-toolkit.gitbook.io/caring-for-community-memory-in-times-of-change)
+
 ## Reflection
 
 Add relevant experience and reflection here. Add `artifact` and `course` values above as applicable.
